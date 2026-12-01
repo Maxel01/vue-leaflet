@@ -10,7 +10,7 @@ importers:
     dependencies:
       leaflet:
         specifier: ^2.0.0-beta.2
-        version: 2.0.0-beta.2
+        version: 2.0.0-beta.5
     devDependencies:
       '@playwright/test':
         specifier: ^1.65.1
@@ -113,10 +113,10 @@ importers:
         version: link:..
       '@maxel01/vue-leaflet':
         specifier: ^1.0.0-beta.7
-        version: 1.0.0-beta.7(leaflet@2.0.0-beta.2)(vue@3.5.44(typescript@6.0.3))
+        version: 1.0.0-beta.7(leaflet@2.0.0-beta.5)(vue@3.5.44(typescript@6.0.3))
       leaflet:
-        specifier: ^2.0.0-beta.2
-        version: 2.0.0-beta.2
+        specifier: ^2.0.0-beta.5
+        version: 2.0.0-beta.5
       nuxt:
         specifier: ^4.7.0
         version: 4.7.0(47ed92a891855638eee98f771530646f)
@@ -134,10 +134,10 @@ importers:
         version: link:..
       '@maxel01/vue-leaflet':
         specifier: ^1.0.0-beta.7
-        version: 1.0.0-beta.7(leaflet@2.0.0-beta.2)(vue@3.5.44(typescript@6.0.3))
+        version: 1.0.0-beta.7(leaflet@2.0.0-beta.5)(vue@3.5.44(typescript@6.0.3))
       leaflet:
-        specifier: ^2.0.0-beta.2
-        version: 2.0.0-beta.2
+        specifier: ^2.0.0-beta.5
+        version: 2.0.0-beta.5
       vue:
         specifier: ^3.5.44
         version: 3.5.44(typescript@6.0.3)
@@ -3913,8 +3913,8 @@ packages:
     resolution: {integrity: sha512-b94GiNHQNy6JNTrt5w6zNyffMrNkXZb3KTkCZJb2V1xaEGCk093vkZ2jk3tpaeP33/OiXC+WvK9AxUebnf5nbw==}
     engines: {node: '>= 0.6.3'}
 
-  leaflet@2.0.0-beta.2:
-    resolution: {integrity: sha512-ULOxtVlOGx48Yekh3qe9VtD3XEfEF815tQ2GWjEggaKN72hdth3pdV2cXdADHwtvDSIWAt6dW1J7mJ+CJGbtxw==}
+  leaflet@2.0.0-beta.5:
+    resolution: {integrity: sha512-Uss7RkASrrilTfQcWjej4MaqnoyAZgAk4rT2+gihKjAlqi/axhgdhoRNR99ROMM6ZMZ4WZyvtAuIwQ0VElgu/Q==}
 
   levn@0.4.1:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
@@ -6518,9 +6518,9 @@ snapshots:
       - encoding
       - supports-color
 
-  '@maxel01/vue-leaflet@1.0.0-beta.7(leaflet@2.0.0-beta.2)(vue@3.5.44(typescript@6.0.3))':
+  '@maxel01/vue-leaflet@1.0.0-beta.7(leaflet@2.0.0-beta.5)(vue@3.5.44(typescript@6.0.3))':
     dependencies:
-      leaflet: 2.0.0-beta.2
+      leaflet: 2.0.0-beta.5
       vue: 3.5.44(typescript@6.0.3)
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)':
@@ -9836,7 +9836,7 @@ snapshots:
     dependencies:
       readable-stream: 2.3.8
 
-  leaflet@2.0.0-beta.2:
+  leaflet@2.0.0-beta.5:
     dependencies:
       '@types/geojson': 7946.0.16
 
