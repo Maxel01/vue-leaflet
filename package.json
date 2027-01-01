@@ -80,7 +80,7 @@
     "prettier": "^3.10.1",
     "release-it": "^21.1.2",
     "ts-debounce": "^5.0.1",
-    "ts-morph": "^28.0.0",
+    "ts-morph": "^29.1.1",
     "typescript": "^6.0.3",
     "unplugin-dts": "^1.1.2",
     "vite": "^8.4.0",
